@@ -17,13 +17,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "UpgrardedVPNSTunnel",
-            url: "https://github.com/tozik/LibXray-spm/releases/download/26.12.10/UpgrardedVPNSTunnel.xcframework.zip",
-            checksum: "3e042ac519727c4ef4c2bcaa15fa3950b193c0bcf8567f8faa81054c87b00145"
+            url: "https://github.com/tozik/LibXray-spm/releases/download/26.12.11/UpgrardedVPNSTunnel.xcframework.zip",
+            checksum: "3b7c84c200ce783c89b948c21fb3b460c72c6ad09d5a0eb09ba5b289c1a9e0d7"
         ),
         .binaryTarget(
             name: "BoxTrafficManager",
-            url: "https://github.com/tozik/LibXray-spm/releases/download/26.12.10/BoxTrafficManager.xcframework.zip",
-            checksum: "5cf011a2924bd6cc7a69eb416137d1d6b4add31ff8444db2414ef6a6378c19ca"
+            url: "https://github.com/tozik/LibXray-spm/releases/download/26.12.11/BoxTrafficManager.xcframework.zip",
+            checksum: "9de1d92ce791a2768cdc64720a4c071e54ca8fcea8bb25c0a64ce5c39797731b"
         )
     ]
 )
